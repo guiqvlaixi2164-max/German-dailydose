@@ -48,7 +48,8 @@ not an untidiness. The repo's `.gitignore` is a second line of defence, never th
 
 ## 2. Startup — read the log
 
-Read **only the last 7 blocks**, never the whole file:
+Read **only the last 7 blocks**, never the whole file — the single exception is `--stats` (§9),
+which needs a longer trend:
 
 ```bash
 # line number where the 7th-from-last block starts, then tail from there
@@ -229,7 +230,64 @@ sections, but with items spread across three difficulty levels (A2, B1, B2) insi
 so the first log block is informative. Pick the first id in each rotation and any domain.
 Say plainly that this run calibrates and that later runs adapt.
 
-## 9. Rules that override everything else
+## 9. Arguments
+
+Every flag is a **documented deviation from the standard run**, not a separate procedure:
+resolve the data directory, read the log and run the selection as usual, then apply the
+deviation. Plain-language equivalents count — „nur die Übersetzung heute“ is `--translate`,
+„kurze Runde“ is `--short`.
+
+| Flag | Deviation | Turns | Log |
+|---|---|---|---|
+| *(none)* | the standard run, Sections 1–6 | ≤6 | full block |
+| `--focus <topic>` | force today's B2 topic; accepts an id or the German name | ≤6 | full block |
+| `--topic <domain>` | force today's domain for Sections 3 and 6 | ≤6 | full block |
+| `--short` | Sections 1, 2 and 4 halved to 3 items; Section 5 dropped; reading text 120–160 words; 4 translation sentences instead of 6 | ≤4 | full block, reduced denominators |
+| `--drills` | Sections 1–5 only | ≤3 | `Übersetzung: —` |
+| `--translate` | Section 6 only | ≤3 | drill fields `—` |
+| `--b2` | Section 6 raised to B2 (see below) | ≤6 | full block, note `[--b2]` after the Übersetzung score |
+| `--review` | the whole run is built from `Mitnehmen` and the top error tags | ≤6 | full block |
+| `--stats` | log summary only, no exercises | 1 | **writes nothing** |
+
+### Per-flag detail
+
+**`--focus` / `--topic`** — the forced value is written to the log like any other, so the
+positional rotation resumes *from it* next run. Forcing the same topic daily therefore stalls
+the cycle; say so once if it happens on two consecutive runs.
+
+**`--short`** — halving means 3/3/3 items in Sections 1, 2 and 4. Keep Section 3 (a shorter
+text still exercises reading) and keep the translation block, because dropping production
+entirely would defeat the point of a short session. Section 5 is the one that goes.
+
+**`--drills` / `--translate`** — mutually exclusive. If both are passed, ask which was meant
+rather than guessing. `--translate` must work with **no log at all**: Section 6 needs nothing
+from the log except the anti-repeat preference, which degrades to "sample freely".
+
+**`--b2`** — Section 6 only: use the B2 upgrade phrases from `translation-bank.md` Part 1,
+require today's B2 grammar topic in ≥3 sentences, allow English sources of 12–25 words, lift
+the "never sample these" restriction, and allow up to 3 B2 hint words instead of 1. The
+bare-form hint rule still holds — it is the exercise, not a difficulty setting.
+
+**`--review`** — introduce **no new vocabulary**. Sections 1 and 5 are built entirely from
+`Mitnehmen` items and the two most frequent error tags; Section 2 revisits the topic with the
+worst recent score rather than advancing the rotation; Section 6 is the one mode where ≥4 of
+the 6 hints come from carry-forward. If `Mitnehmen` is empty or the log is missing, say so and
+run a standard session instead — there is nothing to review.
+
+**`--stats`** — the **only** mode permitted to read `progress.md` in full, since a trend needs
+more than 7 blocks. Even so, summarise; never dump the file. Report: sessions logged and date
+range, error tags ranked with their trend over the last 10 blocks, topics covered vs. the two
+rotations (naming what has not come up yet), domains seen, and vocabulary count from the `Neu:`
+lines. Emit no exercises and **write no log block** — `--stats` is a read.
+
+### Precedence
+
+1. `--stats` wins over everything; combined with any other flag, run the summary only.
+2. `--review` overrides the rotation but not `--focus`/`--topic`, which stay authoritative.
+3. `--b2` composes with anything that includes Section 6; it is ignored under `--drills`.
+4. `--short` composes with `--focus`, `--topic` and `--b2`; `--translate` overrides it.
+
+## 10. Rules that override everything else
 
 1. Never reveal answers before the user has responded.
 2. Never write learner data inside the skill repository (§1).

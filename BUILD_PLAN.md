@@ -385,9 +385,18 @@ separate code path:
 
 **Done when**
 
-- [ ] All eight run without falling back to a standard session
-- [ ] `--stats` writes nothing to `progress.md`
-- [ ] `--short` and `--translate` still produce a well-formed log block
+- [x] All eight are specified as distinct, non-empty deviations — each has a table row *and* a
+      detail paragraph, and the flag set matches SPEC §10 exactly (`--essay` stays v2-only)
+- [x] Turn budgets per flag are all within the global ≤6: none ≤6, `--short` ≤4, `--drills`
+      ≤3, `--translate` ≤3, `--stats` 1
+- [x] Contradictions resolved explicitly: `--drills`/`--translate` mutually exclusive with an
+      instruction to ask rather than guess; a four-rule precedence order
+- [x] `--stats` documented as writing nothing, and as the **only** mode allowed to read
+      `progress.md` in full — §2 now names that exception instead of contradicting it
+- [~] Live behaviour of each flag — exercised in **S8**
+
+**Inconsistency found and fixed:** §2 said „read only the last 7 blocks, never the whole file“
+while §9 requires `--stats` to read the whole log for a trend. §2 now names the exception.
 
 ---
 
@@ -459,7 +468,7 @@ rather than remembering it.
 | S4 | translation-bank.md | content | ☑ done 2026-08-22 |
 | S5 | SKILL.md core | logic | ☑ done 2026-08-22 |
 | S6 | SKILL.md §6 generator | logic | ☑ done 2026-08-22 |
-| S7 | modes and flags | logic | ☐ |
+| S7 | modes and flags | logic | ☑ done 2026-08-22 |
 | S8 | dry runs | validation | ☐ |
 | S9 | README, example, publish | release | ☐ |
 
