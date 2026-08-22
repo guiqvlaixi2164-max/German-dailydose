@@ -1,0 +1,3 @@
+# Normalise line endings — this repo is authored on Windows, published for everyone.
+* text=auto eol=lf
+*.md text eol=lf
