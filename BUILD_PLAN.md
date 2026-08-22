@@ -111,8 +111,8 @@ is vague, every drill and every reference inherits the vagueness.
 
 ## Stage 2a — `references/grammar-a2b1.md` (12 revision topics)
 
-**Goal:** the revision spine. Comes before the B2 file because §6 translation sentences are
-built from these topics, so S6 is blocked on it.
+**Goal:** the revision spine for Section 4. Comes before the B2 file because its seed frames
+are harvested into S4's A2–B1.5 structure pool, which S6 samples from.
 
 **Entry template** — every topic gets exactly this, ~25 lines:
 
