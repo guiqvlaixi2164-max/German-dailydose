@@ -254,13 +254,15 @@ longer follows the day's revision topic. One flat list, ~20 entries:
 
 **Done when**
 
-- [ ] 6 functions covered, ≥6 B1 phrases each, every one verb-position-annotated
-- [ ] Every function has ≥2 B2 upgrades
-- [ ] The two daily-drill structures from §6.1 — verb-final after `dass`/`weil`, inversion after
-      a fronted adverbial — each appear in ≥3 functions
-- [ ] Structure pool has ≥18 sampleable entries, each banded A2 / B1 / B1.5, each with ≥1 seed
-- [ ] The six excluded structures are listed explicitly, not merely absent
-- [ ] Ids match S2a's grammar ids where the structures overlap
+- [x] 6 functions covered, 6–7 B1 phrases each, every one verb-position-annotated
+- [x] Every function has 3 B2 upgrades, and one typical failure with the correction
+- [x] The two daily-drill structures from §6.1 — verb-final after `dass`/`weil`, inversion after
+      a fronted adverbial — appear in **6/6** functions
+- [x] Structure pool has **22** sampleable entries (5 A2, 11 B1, 6 B1.5), each with 2 seeds
+- [x] The six excluded structures are listed explicitly in a table with reasons, and the pool
+      shares no id with them
+- [x] Ids match S2a's grammar ids where the structures overlap — all 12 A2–B1 ids are in the
+      pool, and every id claimed „aus grammar-a2b1.md“ exists in that file
 
 ---
 
@@ -435,7 +437,7 @@ rather than remembering it.
 | S2a | grammar-a2b1.md (12) | content | ☑ done 2026-08-22 |
 | S2b | grammar-b2.md (14) | content | ☑ done 2026-08-22 |
 | S3 | vocab-pools.md (4 domains) | content | ☑ done 2026-08-22 |
-| S4 | translation-bank.md | content | ☐ |
+| S4 | translation-bank.md | content | ☑ done 2026-08-22 |
 | S5 | SKILL.md core | logic | ☐ |
 | S6 | SKILL.md §6 generator | logic | ☐ |
 | S7 | modes and flags | logic | ☐ |
