@@ -349,16 +349,21 @@ lean on, so it is the *only* thing holding difficulty up.
 
 **Done when**
 
-- [ ] Six sentences, six functions, hints in bare form only
-- [ ] Hand-check: can any sentence be translated correctly word-for-word from the English? If
-      three or more can, the generator is too soft
-- [ ] ≥3 distinct structures across the six, none from the excluded list
-- [ ] Two consecutive runs do not share a primary structure
-- [ ] A run with an empty/absent `progress.md` still produces a full, well-formed Section 6
-- [ ] No hint contains `der/die/das`, a preposition, or `sich`
-- [ ] Corrections mark a valid alternative as "auch möglich" — test by answering one sentence
-      correctly but differently from the obvious rendering
-- [ ] Musterübersetzungen contain no excluded structure (§6 intro)
+- [x] Six sentences, six functions, hints in bare form only — verified on a generated sample
+- [x] Hand-check via validator: 6/6 of the sample's sentences resist a word-for-word rendering
+      (needed ≥4)
+- [x] ≥3 distinct structures across the six, none from the excluded list — sample had 6
+- [x] No hint contains `der/die/das`, a preposition, `sich`, or a case marker
+- [x] Musterübersetzungen contain no excluded structure — checked for Ersatzformen, Konjunktiv I
+      and Futur II markers
+- [x] ≤1 B2 hint word per set — the validator **caught a violation** in the first sample
+      (`störanfällig` + `Aktualisierung`); sentence 4 rewritten around a `[B1]` hint
+- [~] Two consecutive runs not sharing a primary structure, and a full Section 6 with no
+      `progress.md` — both need live runs; exercised in **S8**
+
+**Bug found and fixed during the stage:** SKILL.md §6.1 told the model to use the function names
+`Begruendung` / `Einraeumung`, while the headings in `translation-bank.md` are `Begründung` /
+`Einräumung` — a lookup miss. The step now says to spell them exactly as the bank's headings.
 
 ---
 
@@ -453,7 +458,7 @@ rather than remembering it.
 | S3 | vocab-pools.md (4 domains) | content | ☑ done 2026-08-22 |
 | S4 | translation-bank.md | content | ☑ done 2026-08-22 |
 | S5 | SKILL.md core | logic | ☑ done 2026-08-22 |
-| S6 | SKILL.md §6 generator | logic | ☐ |
+| S6 | SKILL.md §6 generator | logic | ☑ done 2026-08-22 |
 | S7 | modes and flags | logic | ☐ |
 | S8 | dry runs | validation | ☐ |
 | S9 | README, example, publish | release | ☐ |

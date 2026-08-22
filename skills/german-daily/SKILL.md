@@ -124,14 +124,79 @@ Close with per-section scores and one `Diagnose:` line naming the most frequent 
 **Partial answers:** correct what is there, mark the rest `nicht bearbeitet`, and never reprint
 the worksheet. Score only what was attempted, noting the reduced denominator.
 
-## 6. Translation block (Turn 3 tail → Turn 5)
+## 6. Translation block — Section 6 (emit at Turn 3, correct at Turn 5)
 
-Generated and corrected per `references/translation-bank.md`.
+Six English sentences to render in German, each with hint words. **Level A2–B1.5, deliberately
+below the rest of the session**, and **independent of today's B2 topic and revision topic**.
+This block is broad maintenance of everything already learned, not reinforcement of today's
+lesson. Only the *domain* is shared with Section 3.
 
-> **Stage 6 not yet built.** Until it is, end the session after the Turn-3 correction: tell the
-> user the writing block is not yet available, write the log entry with `Übersetzung: —`, and
-> stop. Do not improvise translation sentences — an unstructured set would teach nothing and
-> would pollute the log's structure history.
+### 6.1 Generation procedure
+
+```
+1. Take today's domain. Take nothing else from today's run.
+2. Sample 3-4 structures at random from the pool in translation-bank.md (Part 2).
+   Preference: skip structures targeted in the last 7 log blocks.
+   Hard rule: never repeat the previous run's primary structure.
+   Hard rule: never sample anything from the "Never sample these" table.
+3. Choose 6 hint pairs freely across A2-B1.5 vocabulary. Carry-forward optional (0-2).
+   At most ONE B2 word in the whole set - i.e. at most one untagged item from
+   vocab-pools.md; the rest must be [B1]-tagged or common A2-B1 words.
+4. Assign the six rhetorical functions in order, spelled exactly as the headings in
+   translation-bank.md Part 1: These, Begründung, Beispiel, Einräumung, Folge, Fazit.
+5. Write each English sentence: 8-18 words, at most ONE subordinate clause.
+   Ramp: 1-2 easy, 3-5 the real work, 6 easy again so the session ends on a
+   finished sentence.
+6. Run the self-check below. Regenerate if it fails - do not ship a soft set.
+7. Emit sentences + hints only. No scaffolding, no model answers, no structure names.
+```
+
+### 6.2 Hint discipline
+
+The hint names the lexeme and **withholds the construction**. That is the whole exercise.
+
+| Word class | Hint form | Never |
+|---|---|---|
+| Verb | bare infinitive — `(Hinweis: erinnern)` | `sich erinnern an + Akk` |
+| Noun | bare stem, no article, no plural — `(Hinweis: Auswirkung)` | `die Auswirkung, -en` |
+| Adjective | uninflected base — `(Hinweis: nachvollziehbar)` | any inflected form |
+
+A hint must never reveal case, preposition, reflexivity, separability, word order or tense.
+Concretely: no `der/die/das`, no preposition, no `sich`, no `+ Akk` / `+ Dat`.
+
+### 6.3 Self-check before emitting
+
+State to yourself, per sentence, which structure it targets. Then verify:
+
+- [ ] **≥4 of 6** sentences fail a literal, word-order-preserving rendering of the English.
+      This is the only thing holding difficulty up now that the topic anchor is gone — if you
+      cannot name four, the set is too soft. Regenerate.
+- [ ] **≥3 distinct structures** across the six. Not four sentences of one Wechselpräposition.
+- [ ] No sentence needs an excluded structure (Konjunktiv I, Partizipialattribute,
+      Nominalisierung, Passiv-Ersatzformen, Futur II, subjektive Modalverben).
+- [ ] Every Musterübersetzung is writable with A2–B1.5 grammar alone.
+- [ ] No hint contains an article, a preposition, `sich`, or a case marker.
+
+### 6.4 Correction (Turn 5)
+
+Per sentence, in this order:
+
+1. **Deine Version** — quoted verbatim.
+2. **Korrektur** — a minimal edit of *their* sentence. Only what is actually wrong.
+3. **Musterübersetzung** — the idiomatic B1 version with the rhetorical scaffolding from
+   `translation-bank.md`. It must be a sentence the user could plausibly have written today,
+   not a display of range.
+4. **Auch möglich** — if their rendering was valid but different, say so and score it correct.
+   If they reached *above* B1 and got it right, note it in one line. **Never rewrite a correct
+   sentence downward to match the model.**
+5. One tagged rule note, English, ≤2 lines, per `correction-style.md`.
+
+Then one **Bausteine** block: every collocation that appeared, each with 2–3 contrasting
+examples per the multi-example rule. These are the lines worth memorising.
+
+Optionally close with one **Bonussatz**: a B2 upgrade of a sentence the user already got right,
+shown as `B1: … → B2: …` with the difference named in one line. Demonstration only — never
+corrected, never scored.
 
 ## 7. Write the log (last turn of every run)
 
