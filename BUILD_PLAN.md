@@ -73,9 +73,9 @@ can exist.
       — verified with `git check-ignore -v` for `progress.md`, `profile.md`, `worksheets/`,
       `data/` and `.claude/`
 - [x] `ls skills/german-daily` shows `SKILL.md` and `references/`
-- [x] Claude Code lists `german-daily` among available skills — confirmed in the next session — `.claude/skills` is a **junction**
-      to `skills/` (created with `New-Item -ItemType Junction`, no admin rights needed), so the
-      skill file is in place; discovery happens at session start, so confirm on the next launch
+- [x] Claude Code lists `german-daily` among available skills — confirmed. `.claude/skills` is a
+      **junction** to `skills/` (`New-Item -ItemType Junction`, no admin rights needed), and the
+      skill appeared in the listing at the next session start
 
 ---
 
