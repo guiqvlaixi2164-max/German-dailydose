@@ -338,7 +338,7 @@ The skill is usable three ways; README documents all three:
 | Mode | How | Data dir |
 |---|---|---|
 | **User skill** (recommended) | copy or symlink `skills/german-daily` → `~/.claude/skills/german-daily` | `~/.german-daily/` |
-| **Project skill** | clone the repo, run Claude Code from it (`skills/` also mirrored at `.claude/skills/`) | still `~/.german-daily/` |
+| **Project skill** | clone the repo, then create `.claude/skills` → `skills/` locally (the link is gitignored, so it is never in the clone) | still `~/.german-daily/` |
 | **Read-only trial** | `/german-daily` after pointing Claude at the cloned folder | `~/.german-daily/` |
 
 Windows symlink command for the README:
@@ -380,6 +380,8 @@ Three lines per error, terse, no praise padding:
 - Every error carries a **tag**:
   `KAS` case · `GEN` gender/plural form · `WOR` word order · `VRB` verb form/tense/mood · `PRP` preposition ·
   `ADJ` adjective ending · `LEX` word choice · `ORT` spelling/capitalisation · `STL` register/style.
+- A compound tag (`[ORT/GEN]`) is **one** error and is counted once, under its first tag; the
+  `Fehler:` totals must sum to the errors actually marked.
 - Per-section score `x/y`, then a **one-line Diagnose** naming the single most frequent tag.
 
 ### 9.2 Lenient spelling policy

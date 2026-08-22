@@ -61,8 +61,19 @@ New-Item -ItemType Junction -Path "$env:USERPROFILE\.claude\skills\german-daily"
 
 If symlinks are unavailable, copy the directory instead — but then re-copy after every `git pull`.
 
-**As a project skill:** run Claude Code from the cloned directory. `.claude/skills` already
-points at `skills/`.
+**As a project skill** (only inside the clone) — the link is not in the repository, so create
+it once after cloning:
+
+```bash
+mkdir -p .claude && ln -s "$PWD/skills" .claude/skills
+```
+
+```powershell
+New-Item -ItemType Directory -Force .claude | Out-Null
+New-Item -ItemType Junction -Path ".claude\skills" -Target "$PWD\skills"
+```
+
+`.claude/` is gitignored, so this stays local and never travels with the repo.
 
 ## First run
 
