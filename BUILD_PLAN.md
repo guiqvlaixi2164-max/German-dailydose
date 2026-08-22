@@ -204,10 +204,13 @@ rotates through fewer.
 
 **Done when**
 
-- [ ] 4 domains × ~60 items, every item with gender + plural + collocation + example
-- [ ] ≥20 items per domain tagged `[B1]`
-- [ ] No item appears in two domains
-- [ ] Spot-check 10 random items for a wrong gender or a plural that does not exist
+- [x] 4 domains × 60 items (32 nouns / 16 verbs / 12 adjectives), every item with gender +
+      plural + collocation + example — checked by script, no noun left unmarked
+- [x] ≥20 items per domain tagged `[B1]`: 26 / 21 / 21 / 21
+- [x] No item appears in two domains — 240 unique headwords
+- [x] Spot-check found two real errors, both fixed: `der Vorgesetzte` was labelled n-Deklination
+      when it is an adjectival noun (ein Vorgesetzt**er**), and `die Belastung der Umwelt` was a
+      phrase duplicating `die Belastung` from another domain — replaced with `die Dürre`, -n
 
 ---
 
@@ -431,7 +434,7 @@ rather than remembering it.
 | S1 | correction-style.md | logic | ☑ done 2026-08-22 |
 | S2a | grammar-a2b1.md (12) | content | ☑ done 2026-08-22 |
 | S2b | grammar-b2.md (14) | content | ☑ done 2026-08-22 |
-| S3 | vocab-pools.md (4 domains) | content | ☐ |
+| S3 | vocab-pools.md (4 domains) | content | ☑ done 2026-08-22 |
 | S4 | translation-bank.md | content | ☐ |
 | S5 | SKILL.md core | logic | ☐ |
 | S6 | SKILL.md §6 generator | logic | ☐ |
