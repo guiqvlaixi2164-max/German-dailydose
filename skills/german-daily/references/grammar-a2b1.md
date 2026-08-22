@@ -163,7 +163,7 @@ attributive superlative needs an article and an adjective ending.
 
 **Examples** — axis: als vs. wie, predicative vs. attributive, irregular forms
 - Diese Lösung ist **billiger als** die andere.   [Komparativ + als] cheaper than the other one
-- Sie arbeitet **schneller als** ich.             [Adverb, kein Endung]
+- Sie arbeitet **schneller als** ich.             [Adverb, keine Endung]
 - Das ist **die beste** Lösung.                   [attributiv, unregelmäßig gut → best-]
 - Im Winter ist das Problem **am größten**.       [prädikativ, mit Umlaut] the problem is greatest
 - Er ist **genauso alt wie** ich.                 [Gleichheit — kein -er, kein als]

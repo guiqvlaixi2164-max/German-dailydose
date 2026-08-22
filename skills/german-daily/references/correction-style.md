@@ -1,7 +1,10 @@
 # Correction style
 
-How every error in a session is marked, tagged, explained and scored. Loaded on every run.
+How every error in a session is marked, tagged, explained and scored.
 Rules here override any general instinct about how to give feedback.
+
+**Loading:** the one reference read **in full on every run** — it is short for that reason.
+Keep it under ~120 lines.
 
 ---
 

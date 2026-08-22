@@ -160,9 +160,9 @@ the set doubles as a stock of essay building blocks. Scaffolding is B1-standard:
 | 1 | **These** — state the position | Ich bin der Meinung, dass … / Viele Menschen glauben, dass … |
 | 2 | **Begründung** — justify it | Der Grund dafür ist, dass … / Das liegt daran, dass … / …, denn … |
 | 3 | **Beispiel** — concretise | Ein gutes Beispiel dafür ist … / Zum Beispiel … |
-| 4 | **Einräumung** — concede the counter-view | Zwar …, aber … / Natürlich …, trotzdem … / Auf der anderen Seite … |
-| 5 | **Folge** — draw the consequence | Deshalb … / Aus diesem Grund … / Das bedeutet, dass … |
-| 6 | **Fazit** — conclude | Insgesamt … / Zusammenfassend kann man sagen, dass … / Meiner Meinung nach … |
+| 4 | **Einräumung** — concede the counter-view | Zwar …, aber … / Natürlich …, trotzdem … / Auf der einen Seite …, auf der anderen Seite … |
+| 5 | **Folge** — draw the consequence | Deshalb … / Deswegen … / Das bedeutet, dass … |
+| 6 | **Fazit** — conclude | Insgesamt … / Alles in allem … / Zusammenfassend kann man sagen, dass … |
 
 Two structures recur here and are worth drilling every single day, because they are where B1
 learners lose the sentence: **verb-final in the `dass`/`weil` clause**, and **inversion after a

@@ -214,7 +214,7 @@ day's domain.
   Die Zahlen stammen aus einer zuverlässigen Quelle.
 - **der Anbieter**, - — provider · *den Anbieter wechseln*
   Nach der Preiserhöhung haben wir den Anbieter gewechselt.
-- **die Nutzung**, kein Pl. — use, usage · *die Nutzung personenbezogener Daten*
+- **die Nutzung**, -en — use, usage · *die Nutzung personenbezogener Daten*
   Die Nutzung personenbezogener Daten muss begründet werden.
 - **die Voraussetzung**, -en — prerequisite · *Voraussetzung für + Akk sein*
   Ein aktueller Browser ist Voraussetzung für die Anmeldung.
@@ -307,7 +307,7 @@ day's domain.
   Er bringt alle nötigen Qualifikationen mit.
 - **die Erfahrung**, -en `[B1]` — experience · *Erfahrung sammeln*
   Im Ausland hat sie wertvolle Erfahrungen gesammelt.
-- **die Kenntnisse**, nur Pl. — knowledge, skills · *gute Kenntnisse in + Dat*
+- **die Kenntnisse**, Pl. (Sg. die Kenntnis, in dieser Bedeutung meist Pl.) — knowledge, skills · *gute Kenntnisse in + Dat*
   Gute Kenntnisse in Excel werden vorausgesetzt.
 - **die Fähigkeit**, -en — ability · *eine Fähigkeit entwickeln*
   Die Fähigkeit zuzuhören wird oft unterschätzt.
@@ -351,7 +351,7 @@ day's domain.
   Im Dezember hat das Team viele Überstunden geleistet.
 - **die Zuständigkeit**, -en — remit, responsibility · *die Zuständigkeit klären*
   Zuerst müssen wir die Zuständigkeiten klären.
-- **die Unterlagen**, nur Pl. — documents · *die Unterlagen zusenden*
+- **die Unterlagen**, Pl. (Sg. die Unterlage, hier meist Pl.) — documents · *die Unterlagen zusenden*
   Bitte senden Sie uns die vollständigen Unterlagen zu.
 - **der Eindruck**, ¨-e `[B1]` — impression · *einen guten Eindruck machen*
   Im Gespräch hat sie einen sehr guten Eindruck gemacht.
