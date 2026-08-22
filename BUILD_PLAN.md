@@ -69,9 +69,13 @@ can exist.
 
 **Done when**
 
-- [ ] `git status` clean after creating a dummy `progress.md` at the repo root (it must be ignored)
-- [ ] `ls skills/german-daily` shows `SKILL.md` and `references/`
-- [ ] Claude Code lists `german-daily` among available skills
+- [x] `git status` clean after creating a dummy `progress.md` at the repo root (it must be ignored)
+      — verified with `git check-ignore -v` for `progress.md`, `profile.md`, `worksheets/`,
+      `data/` and `.claude/`
+- [x] `ls skills/german-daily` shows `SKILL.md` and `references/`
+- [~] Claude Code lists `german-daily` among available skills — `.claude/skills` is a **junction**
+      to `skills/` (created with `New-Item -ItemType Junction`, no admin rights needed), so the
+      skill file is in place; discovery happens at session start, so confirm on the next launch
 
 ---
 
@@ -406,7 +410,7 @@ rather than remembering it.
 
 | Stage | Deliverable | Kind | Status |
 |---|---|---|---|
-| S0 | skeleton, LICENSE, .gitignore | setup | ☐ |
+| S0 | skeleton, LICENSE, .gitignore | setup | ☑ done 2026-08-22 |
 | S1 | correction-style.md | logic | ☐ |
 | S2a | grammar-a2b1.md (12) | content | ☐ |
 | S2b | grammar-b2.md (14) | content | ☐ |
