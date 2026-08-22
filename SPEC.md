@@ -1,12 +1,11 @@
 # SPEC — `german-daily` Claude Code Skill
 
 **Status:** approved scope, not yet implemented
-**Owner:** jiaqi.pan.at@gmail.com
 **Revision:** 4 (2026-08-22) — Section 6 decoupled from the day's topics, sampling randomly
 across A2–B1.5; carry-forward quotas lowered throughout.
 *(Rev. 3: writing block dropped to B1; Bonussatz and `--b2`.)*
 *(Rev. 2: public/private split, example-density rules, translation-based writing, lenient spelling.)*
-**Repo root:** `C:\Users\pan\Desktop\cc_german` (to be published as a **public** GitHub repo)
+**Repo:** this directory, to be published as a **public** GitHub repo
 
 ---
 
@@ -317,7 +316,7 @@ cc_german/
 Resolution order, first hit wins:
 
 1. `$GERMAN_DAILY_HOME` environment variable
-2. `~/.german-daily/` → on this machine `C:\Users\pan\.german-daily\`
+2. `~/.german-daily/` — on Windows `%USERPROFILE%\.german-daily\`
 
 ```
 ~/.german-daily/

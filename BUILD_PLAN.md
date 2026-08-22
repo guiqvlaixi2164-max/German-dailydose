@@ -402,7 +402,8 @@ rather than remembering it.
 - [ ] Clone the repo to a fresh directory, run `/german-daily` there, confirm the data dir is
       created at `~/.german-daily/` and the clone stays clean
 - [ ] LICENSE present, README install steps executed verbatim on a clean path
-- [ ] No hardcoded `C:\Users\pan\…` anywhere in `skills/`
+- [ ] No absolute or user-specific paths anywhere in `skills/` — grep for `C:\`, `/home/`,
+      `/Users/` and the current username; the skill must resolve everything at runtime
 
 ---
 
