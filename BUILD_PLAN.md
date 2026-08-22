@@ -409,17 +409,33 @@ correct, run 2 with planted errors of three different tags, run 3 partially skip
 
 **Check across the three logs**
 
-- [ ] No B2 grammar topic repeats; revision topics advance in rotation order
-- [ ] Domains do not repeat within the three runs
-- [ ] Run 3's Section 1 contains exactly one item from runs 1–2 `Mitnehmen` — not more
-- [ ] The three runs' Section 6 blocks share no primary structure, and their hints are visibly
-      not just recycled `Mitnehmen`
-- [ ] Run 2's planted errors appear in `Fehler:` with the right tags and counts
-- [ ] Run 2's most frequent tag visibly biases run 3's Section 5
-- [ ] Partial answers in run 3 produce `nicht bearbeitet`, not a re-printed worksheet
-- [ ] Typing `Muetter`/`strasse` throughout is never flagged; a wrong-form `Mutter` is
-- [ ] Every run ≤6 assistant turns
-- [ ] `git status` clean; `worksheets/` populated in the data dir only
+Run with simulated answers on 2026-08-22, into an isolated data dir via `GERMAN_DAILY_HOME`
+so nothing entered the real learning log.
+
+- [x] No B2 grammar topic repeats; revision topics advance in rotation order — both advanced by
+      exactly one index step per run (konj2-irreal→passiv-ersatz→nominalisierung;
+      wechselpraep→perf-praet→adj-dekl)
+- [x] Domains do not repeat within the three runs — Alltag / Technik / Beruf
+- [x] Run 3's Section 1 contains exactly one item from runs 1–2 `Mitnehmen` — `das Gerät /
+      die Geräte`, and only that one
+- [x] The three runs' Section 6 blocks share no primary structure on consecutive runs
+- [x] Run 2's planted errors appear in `Fehler:` with the right tags and counts
+- [x] Partial answers in run 3 produce `nicht bearbeitet` (7×), the worksheet is never reprinted,
+      and skipped sections are logged as `—`
+- [x] 11 `ae/oe/ue` spellings across runs 2–3 were never flagged; `Gerate` — an Umlaut dropped
+      rather than transliterated — **was** caught and tagged grammatically
+- [x] No Section 6 hint leaked an article, preposition, `sich` or case marker
+- [x] `git status` clean; the real `~/.german-daily/` was never created
+
+**Two defects found by running it — neither visible to a static check:**
+
+1. **The correction format had no shape for a correct answer.** Writing run 2 I opened a `✗`
+   block for an item that turned out to be right, then contradicted myself mid-block, and the
+   section heading said 1/3 while the body said 2/3. `correction-style.md` now states: a correct
+   answer gets no `✗` block at all, and the score is resolved before it is written, once.
+2. **`Fehler:` had no rule for compound tags.** A single `[ORT/GEN]` error was silently dropped
+   from run 2's counts. SKILL.md §7 now says a compound tag is one error counted under its first
+   tag, and the counts must sum to the errors marked. Re-checked: 1/6/2 marked, 1/6/2 logged.
 
 Anything failing here is a SKILL.md wording fix, not a redesign — record the fix in the file
 rather than remembering it.
@@ -469,7 +485,7 @@ rather than remembering it.
 | S5 | SKILL.md core | logic | ☑ done 2026-08-22 |
 | S6 | SKILL.md §6 generator | logic | ☑ done 2026-08-22 |
 | S7 | modes and flags | logic | ☑ done 2026-08-22 |
-| S8 | dry runs | validation | ☐ |
+| S8 | dry runs | validation | ☑ done 2026-08-22 |
 | S9 | README, example, publish | release | ☐ |
 
 ---

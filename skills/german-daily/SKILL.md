@@ -217,6 +217,9 @@ blocks. Use **ids**, not German topic names: the id is the key rotation depends 
 Rules for the block:
 - `Neu:` lists only words the user met for the first time today, with a short English gloss.
 - `Fehler:` counts Tier-2 errors only. Tier 0 and Tier 1 never appear.
+- A **compound tag** (`[ORT/GEN]`) is one error and counts once, under its **first** tag —
+  otherwise the totals drift above the number of mistakes actually made.
+- The tag counts must sum to the errors marked in the correction. Check before writing.
 - `Mitnehmen:` is non-empty unless the session was flawless — it drives tomorrow's carry-forward.
 - A skipped section is written as `—`, not omitted, so the columns stay parseable.
 

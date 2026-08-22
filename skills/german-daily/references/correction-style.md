@@ -39,6 +39,11 @@ Exactly this shape, nothing added:
 - If their version is correct but different from the expected one, write `Auch möglich:` and
   explain the nuance in one line. This is never scored as an error.
 - The `(gemeint: …)` line appears only when the intended meaning is genuinely unclear.
+- **A correct answer gets no ✗ block at all.** If it is worth a remark, write a single ✓ line
+  and nothing else. Never open an error block and then conclude the answer was right — decide
+  first, write second.
+- **Resolve every item before writing the score.** State the score once, in the section
+  heading. If the heading and the body disagree, you edited mid-pass — recount, don't patch.
 
 ## 3. Multi-example rule
 
