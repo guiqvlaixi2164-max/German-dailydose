@@ -86,7 +86,8 @@ Präpositionen + Präpositionalpronomen (darauf, worüber) · Relativsätze (was
 n-Deklination · subjektive Modalverben (er soll krank sein) · Futur II · Nebensatzkonnektoren
 (indem, sodass, ohne dass, anstatt zu) · erweiterte Infinitivkonstruktionen · Genitivpräpositionen.
 
-**A2–B1 revision rotation (§4)** — cycles independently of §2:
+**A2–B1 revision rotation (§4)** — cycles independently of §2. Each topic has a stable `id`
+defined in `references/grammar-a2b1.md`; that id, not the German name, is the log key:
 Wechselpräpositionen · Perfekt vs. Präteritum · Adjektivdeklination (alle drei) ·
 Dativ-/Akkusativverben · trennbare/untrennbare Verben · Komparativ & Superlativ ·
 dass/weil/wenn/als · Reflexivverben · Imperativ · Possessiv- und Personalpronomen ·
@@ -412,8 +413,8 @@ Every worksheet header carries one line: *„Umlaute dürfen als ae/oe/ue, ß al
 
 ```markdown
 ## 2026-08-22
-- Grammatik: Konjunktiv II (irreal) — 5/6
-- Wiederholung: Wechselpräpositionen — 4/5
+- Grammatik: konj2-irreal — 5/6
+- Wiederholung: wechselpraep — 4/5
 - Lesen: Technik & IT — 4/4 | Wortschatz: 5/6 | Rektion: 2/3 | Übersetzung: 4/6
 - Neu: die Auswirkung (impact), abwägen (weigh up), der Vorbehalt (reservation),
        nachvollziehbar (comprehensible), sich durchsetzen (prevail), zumal (especially since)

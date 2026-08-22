@@ -149,10 +149,14 @@ into the §6 sampling pool in S4, not tied to the day this topic comes up in rot
 
 **Done when**
 
-- [ ] 12 entries, all with the full template, all with stable `id:` slugs
-- [ ] Every entry has ≥4 examples spanning a *named* contrast axis and ≥1 ✗ line
-- [ ] Every entry has 2 translation seeds that genuinely fail under literal word order
-- [ ] Ids match the rotation list in SPEC §4 exactly (they become log keys)
+- [x] 12 entries, all with the full template, all with stable `id:` slugs
+- [x] Every entry has ≥4 examples (6–7 each) spanning a *named* contrast axis and ≥1 ✗ line
+- [x] Every entry has 2 translation seeds that genuinely fail under literal word order
+- [x] Ids match the rotation list in SPEC §4 exactly, in the same order — verified by diffing
+      the file's index table against the twelve `[id: …]` markers
+
+**Decided during the stage:** the `id`, not the German topic name, is the log key. SPEC §4 now
+points at the reference file as the source of ids, and the §9.3 log sample uses them.
 
 ---
 
@@ -423,7 +427,7 @@ rather than remembering it.
 |---|---|---|---|
 | S0 | skeleton, LICENSE, .gitignore | setup | ☑ done 2026-08-22 |
 | S1 | correction-style.md | logic | ☑ done 2026-08-22 |
-| S2a | grammar-a2b1.md (12) | content | ☐ |
+| S2a | grammar-a2b1.md (12) | content | ☑ done 2026-08-22 |
 | S2b | grammar-b2.md (14) | content | ☐ |
 | S3 | vocab-pools.md (4 domains) | content | ☐ |
 | S4 | translation-bank.md | content | ☐ |
