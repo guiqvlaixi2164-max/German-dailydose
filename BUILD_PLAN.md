@@ -174,10 +174,12 @@ does not require these topics (§6.2).
 
 **Done when**
 
-- [ ] 14 entries matching the §4 rotation, ids stable
-- [ ] Each has a recognition trap distinct from its drill patterns
-- [ ] Konjunktiv II, Passiv-Ersatzformen and Nominalisierung — the three you will hit most —
-      have 5+ examples each
+- [x] 14 entries matching the §4 rotation, ids stable — index table diffed against the entry
+      markers, identical and in order
+- [x] Each has a recognition trap distinct from its drill patterns — the trap names a *production*
+      failure, the drills name an *exercise format*
+- [x] Konjunktiv II (7), Passiv-Ersatzformen (8) and Nominalisierung (7) have 5+ examples each;
+      every other entry has 6–7
 
 ---
 
@@ -428,7 +430,7 @@ rather than remembering it.
 | S0 | skeleton, LICENSE, .gitignore | setup | ☑ done 2026-08-22 |
 | S1 | correction-style.md | logic | ☑ done 2026-08-22 |
 | S2a | grammar-a2b1.md (12) | content | ☑ done 2026-08-22 |
-| S2b | grammar-b2.md (14) | content | ☐ |
+| S2b | grammar-b2.md (14) | content | ☑ done 2026-08-22 |
 | S3 | vocab-pools.md (4 domains) | content | ☐ |
 | S4 | translation-bank.md | content | ☐ |
 | S5 | SKILL.md core | logic | ☐ |
