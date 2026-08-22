@@ -73,7 +73,7 @@ can exist.
       — verified with `git check-ignore -v` for `progress.md`, `profile.md`, `worksheets/`,
       `data/` and `.claude/`
 - [x] `ls skills/german-daily` shows `SKILL.md` and `references/`
-- [~] Claude Code lists `german-daily` among available skills — `.claude/skills` is a **junction**
+- [x] Claude Code lists `german-daily` among available skills — confirmed in the next session — `.claude/skills` is a **junction**
       to `skills/` (created with `New-Item -ItemType Junction`, no admin rights needed), so the
       skill file is in place; discovery happens at session start, so confirm on the next launch
 
@@ -102,10 +102,14 @@ is vague, every drill and every reference inherits the vagueness.
 
 **Done when**
 
-- [ ] Every one of the nine tags has a worked example
-- [ ] The spelling procedure decides the six test cases: `Muetter`, `Mutter`(pl.), `strasse`,
-      `Termim`, `der termin`, `schon`/`schön`
-- [ ] File is under ~120 lines — it is quoted often, so it must stay cheap to load
+- [x] Every one of the nine tags has a worked example — one ✗→✓ pair each in the tag table
+- [x] The spelling procedure decides all six test cases, in an explicit table: `Muetter`,
+      `Mutter`(pl.), `strasse`, `Termim`, `der termin`, `schon`/`schön` — plus `grosser`/`größer`
+- [x] File is 119 lines — under the ~120 budget
+
+**Decided during the stage:** `GEN` now covers wrong **gender or plural form** of a noun.
+A missing-Umlaut plural (`Mutter` for `Mütter`) is a morphology error and needed a home in the
+nine-tag set; SPEC §9.1 updated to match.
 
 ---
 
@@ -399,6 +403,12 @@ rather than remembering it.
 **Pre-publish checklist**
 
 - [ ] `git ls-files` contains no `progress.md`, no `worksheets/`, no personal content
+- [ ] `git log --format='%an <%ae>'` shows no personal name or address — commit metadata is as
+      public as the files. Repo-local identity is set to `german-daily
+      <german-daily@users.noreply.github.com>`; to link commits to a GitHub profile instead,
+      use that account's `ID+username@users.noreply.github.com` from Settings → Emails
+- [ ] `git grep -i -E "<your name>|<your email>|C:\\\\Users|/home/|/Users/"` returns nothing —
+      substitute your own identifiers when running it, don't write them into this file
 - [ ] Clone the repo to a fresh directory, run `/german-daily` there, confirm the data dir is
       created at `~/.german-daily/` and the clone stays clean
 - [ ] LICENSE present, README install steps executed verbatim on a clean path
@@ -412,7 +422,7 @@ rather than remembering it.
 | Stage | Deliverable | Kind | Status |
 |---|---|---|---|
 | S0 | skeleton, LICENSE, .gitignore | setup | ☑ done 2026-08-22 |
-| S1 | correction-style.md | logic | ☐ |
+| S1 | correction-style.md | logic | ☑ done 2026-08-22 |
 | S2a | grammar-a2b1.md (12) | content | ☐ |
 | S2b | grammar-b2.md (14) | content | ☐ |
 | S3 | vocab-pools.md (4 domains) | content | ☐ |

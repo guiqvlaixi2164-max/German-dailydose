@@ -377,7 +377,7 @@ Three lines per error, terse, no praise padding:
 - The item, the correction and the model answer are in **German**; the rule note is in **English**, ≤2 lines.
 - Key items additionally get the multi-example treatment of §7.
 - Every error carries a **tag**:
-  `KAS` case · `GEN` gender · `WOR` word order · `VRB` verb form/tense/mood · `PRP` preposition ·
+  `KAS` case · `GEN` gender/plural form · `WOR` word order · `VRB` verb form/tense/mood · `PRP` preposition ·
   `ADJ` adjective ending · `LEX` word choice · `ORT` spelling/capitalisation · `STL` register/style.
 - Per-section score `x/y`, then a **one-line Diagnose** naming the single most frequent tag.
 
