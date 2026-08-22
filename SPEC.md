@@ -424,7 +424,11 @@ Every worksheet header carries one line: *„Umlaute dürfen als ae/oe/ue, ß al
 
 Read policy (keeps per-run cost flat as the log grows):
 - At Turn 1 read **only the last 7 blocks** (tail, not the whole file).
-- Use them to: pick a B2 topic unused for 14 days; take the next revision topic in rotation;
+- Use them to: advance all three rotations **positionally** — the B2 topic, the A2–B1 revision
+  topic and the domain each move one step from the most recent entry, wrapping. Positional
+  rotation is what makes „no B2 repeat within 14 days“ and „no domain twice in three runs“ hold
+  by construction; „first one not seen recently“ does not — it starves the tail of each list.
+- Use them further to:
   pull **one** `Mitnehmen` item into Section 1 (a second only after a ≤3/6 vocabulary score),
   and at most one into Section 5 if that Rektion item was previously wrong; bias Section 5
   toward the two most frequent error tags; note which structures Section 6 has recently

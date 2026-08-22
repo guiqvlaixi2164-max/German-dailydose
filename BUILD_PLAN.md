@@ -292,10 +292,24 @@ selected for today and the *one* vocab domain in play. Never load a whole refere
 
 **Done when**
 
-- [ ] A full run produces Sections 1–5 with correct counts and no answers leaked
-- [ ] `progress.md` appears in `~/.german-daily/`, not in the repo
-- [ ] A second run picks a different grammar topic, the next revision topic, a different domain
-- [ ] Deleting `progress.md` triggers calibration rather than an error
+- [x] Section spec totals 24 drill items (6/6/4/5/3), matching SPEC §4; the no-answers rule is
+      stated as an absolute for Turn 1
+- [x] The documented log-read snippet was executed against a 9-block log (returns exactly 7),
+      a 2-block log (returns 2) and a missing file (defaults to line 1, no crash)
+- [x] The §3 selection rules were **executed as written** over 30 simulated runs: all 14 B2
+      topics, all 12 revision topics and all 4 domains are reached, the smallest gap between two
+      runs of the same B2 topic is exactly 14, and no domain repeats in any window of three
+- [x] All five referenced files exist; frontmatter parses; every override rule present verbatim
+- [~] Live behaviour — a real session producing the worksheet, writing to `~/.german-daily/`, and
+      calibrating when the log is deleted — is exercised in **S8**, which is what the dry runs are
+      for. Nothing here can be confirmed by inspection alone.
+
+**Bugs found and fixed during the stage** (both caught by executing the rules, not by reading
+them): B2-topic selection was specified as „first id not seen in the last 7 blocks“, which with a
+7-block window cycles only the first **8 of 14** topics and never reaches the rest; domain
+selection was „next one not used in the last two blocks“, which cycles only **3 of 4** domains.
+Both are now positional rotations, which satisfy the SPEC constraints by construction. SPEC §9.3
+updated to match.
 
 ---
 
@@ -438,7 +452,7 @@ rather than remembering it.
 | S2b | grammar-b2.md (14) | content | ☑ done 2026-08-22 |
 | S3 | vocab-pools.md (4 domains) | content | ☑ done 2026-08-22 |
 | S4 | translation-bank.md | content | ☑ done 2026-08-22 |
-| S5 | SKILL.md core | logic | ☐ |
+| S5 | SKILL.md core | logic | ☑ done 2026-08-22 |
 | S6 | SKILL.md §6 generator | logic | ☐ |
 | S7 | modes and flags | logic | ☐ |
 | S8 | dry runs | validation | ☐ |
