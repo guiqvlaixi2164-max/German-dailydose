@@ -457,17 +457,25 @@ rather than remembering it.
 
 **Pre-publish checklist**
 
-- [ ] `git ls-files` contains no `progress.md`, no `worksheets/`, no personal content
-- [ ] `git log --format='%an <%ae>'` shows no personal name or address — commit metadata is as
-      public as the files. Repo-local identity is set to `german-daily
-      <german-daily@users.noreply.github.com>`; to link commits to a GitHub profile instead,
-      use that account's `ID+username@users.noreply.github.com` from Settings → Emails
-- [ ] `git grep -i -E "<your name>|<your email>|C:\\\\Users|/home/|/Users/"` returns nothing —
-      substitute your own identifiers when running it, don't write them into this file
-- [ ] Clone the repo to a fresh directory, run `/german-daily` there, confirm the data dir is
-      created at `~/.german-daily/` and the clone stays clean
-- [ ] LICENSE present, README install steps executed verbatim on a clean path
-- [ ] No absolute or user-specific paths anywhere in `skills/` — grep for `C:\`, `/home/`,
+- [x] `git ls-files` contains no `progress.md`, no `worksheets/`, no personal content — 15
+      tracked files: design docs, the skill, and its references
+- [x] `git log --format='%an <%ae>'` shows one non-identifying identity,
+      `german-daily <german-daily@users.noreply.github.com>`. To link commits to a GitHub
+      profile instead, set the repo-local email to that account's noreply address from
+      Settings → Emails **before pushing**
+- [x] No name, address, absolute path or username anywhere in tracked files or in `skills/`
+- [x] Cloned to a fresh directory: 15 files, no data files travelled, `.gitignore` still blocks
+      a `progress.md` created inside the clone, all three README links resolve
+- [x] README install steps executed **verbatim** in that clone — the project-scope link was
+      created and `.claude/skills/german-daily/SKILL.md` resolved through it
+- [x] Simulated data written to `GERMAN_DAILY_HOME` landed outside the clone, which stayed clean
+- [x] LICENSE present; README's section table totals 30 items and its flag list matches SKILL.md
+- [ ] `git remote add origin <url>` and push — **left for the owner**, no remote configured
+
+**Defect found by the fresh-clone test:** the README claimed „run Claude Code from the cloned
+directory, `.claude/skills` already points at `skills/`“. It does not — `.claude/` is gitignored,
+so that junction existed only in the working copy where it was created, and a fresh clone had no
+project-scope link at all. README and SPEC §8.3 now give the one-off command for both shells.
       `/Users/` and the current username; the skill must resolve everything at runtime
 
 ---
@@ -486,7 +494,7 @@ rather than remembering it.
 | S6 | SKILL.md §6 generator | logic | ☑ done 2026-08-22 |
 | S7 | modes and flags | logic | ☑ done 2026-08-22 |
 | S8 | dry runs | validation | ☑ done 2026-08-22 |
-| S9 | README, example, publish | release | ☐ |
+| S9 | README, example, publish | release | ☑ built 2026-08-22 (push pending) |
 
 ---
 
