@@ -1,0 +1,20 @@
+# ── Learner data must never enter this repo ──────────────────────────
+# The skill writes progress to $GERMAN_DAILY_HOME or ~/.german-daily/.
+# These rules are a backstop in case it is ever pointed here by mistake.
+progress.md
+profile.md
+worksheets/
+data/
+.german-daily/
+*.local.md
+
+# Local skill mirror (junction to skills/ for project-scope discovery)
+.claude/
+
+# OS / editor noise
+Thumbs.db
+desktop.ini
+.DS_Store
+*.swp
+.idea/
+.vscode/
