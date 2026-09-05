@@ -470,7 +470,9 @@ rather than remembering it.
       created and `.claude/skills/german-daily/SKILL.md` resolved through it
 - [x] Simulated data written to `GERMAN_DAILY_HOME` landed outside the clone, which stayed clean
 - [x] LICENSE present; README's section table totals 30 items and its flag list matches SKILL.md
-- [ ] `git remote add origin <url>` and push — **left for the owner**, no remote configured
+- [x] `git remote add origin <url>` and push — pushed 2026-09-05 to
+      `github.com/guiqvlaixi2164-max/German-dailydose`, 19 commits under the `german-daily`
+      noreply identity
 
 **Defect found by the fresh-clone test:** the README claimed „run Claude Code from the cloned
 directory, `.claude/skills` already points at `skills/`“. It does not — `.claude/` is gitignored,
@@ -494,7 +496,7 @@ project-scope link at all. README and SPEC §8.3 now give the one-off command fo
 | S6 | SKILL.md §6 generator | logic | ☑ done 2026-08-22 |
 | S7 | modes and flags | logic | ☑ done 2026-08-22 |
 | S8 | dry runs | validation | ☑ done 2026-08-22 |
-| S9 | README, example, publish | release | ☑ built 2026-08-22 (push pending) |
+| S9 | README, example, publish | release | ☑ done 2026-09-05 (pushed) |
 
 ---
 
